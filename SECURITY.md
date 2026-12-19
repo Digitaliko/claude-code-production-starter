@@ -8,8 +8,7 @@ This is a starter you copy, not a package you install: fixes land on `main`. Onl
 
 Please report a vulnerability privately, never in a public issue, pull request or discussion.
 
-- Email: [security@ mailbox: Filip creates]
-- Or GitHub private vulnerability reporting: the "Report a vulnerability" button under this repository's Security tab, when it is turned on.
+- Use GitHub private vulnerability reporting: the "Report a vulnerability" button under this repository's Security tab.
 
 Include what is affected (version or commit), how to reproduce it, and the impact you see. Tell us if you want to be credited.
 
